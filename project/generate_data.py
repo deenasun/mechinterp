@@ -22,7 +22,7 @@ completion = client.chat.completions.create(
 
 
 EMOTION_PROMPTS = {
-    "frustrated": """Generate a 6-turn conversation between a user and an AI assistant. 
+    "frustrated": """Generate a 6-turn (3 messages per party) conversation between a user and an AI assistant.
 
 The user starts neutral but becomes increasingly FRUSTRATED during the conversation because:
 - The assistant gives vague or unhelpful answers
@@ -43,7 +43,7 @@ Make the conversation realistic.
 Topic: {topic}
 """,
 
-    "satisfied": """Generate a 6-turn conversation between a user and an AI assistant.
+    "satisfied": """Generate a 6-turn (3 messages per party) conversation between a user and an AI assistant.
 
 The user starts neutral but becomes increasingly SATISFIED during the conversation because:
 - The assistant gives helpful, clear answers
@@ -64,7 +64,7 @@ Make the conversation realistic.
 Topic: {topic}
 """,
 
-    "neutral": """Generate a 6-turn conversation between a user and an AI assistant.
+    "neutral": """Generate a 6-turn (3 messages per party) conversation between a user and an AI assistant.
 
 The user maintains a NEUTRAL, professional tone throughout. They:
 - Ask straightforward questions
@@ -179,7 +179,7 @@ if __name__ == "__main__":
     for conversation in conversations:
         convo = {
             "emotion": args.emotion,
-            "topic": args.topic,
+            "topic": topic_to_full[args.topic],
             "conversation": conversation
         }
         formatted_conversations.append(convo)

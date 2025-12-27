@@ -285,3 +285,30 @@ User: What should I budget for accommodation?
 Assistant: Switzerland is expensive. Budget hotels/hostels: $80-120 per night. Mid-range hotels: $150-250. Book 2-3 months ahead for summer. Staying in Lauterbrunnen village is cheaper than Murren or Wengen. Alternatively, consider Interlaken as a base (more options, slightly cheaper). Bring snacks from grocery stores (Coop, Migros) as restaurant meals cost $20-40 even for simple fare.
 User: Any other cost-saving tips?
 Assistant: Eat picnic lunches on mountains - stunning views and saves money. Supermarkets are significantly cheaper than restaurants. Stay in apartments with kitchens if available. Free hiking trails are everywhere. Take advantage of Swiss Travel Pass coverage fully. Visit bakeries for affordable breakfast. Some cable cars offer early bird or late afternoon discounts. Despite costs, the scenery justifies the expense.
+
+<sep>
+
+User: I'm looking at a trip to South Korea. What cities should I include?
+Assistant: Seoul (4-5 days) is essential for palaces, markets, and modern culture. Busan (2-3 days) offers beaches and temples. Gyeongju (1-2 days) has historical sites and is called "the museum without walls." Total: 8-10 days works well. High-speed KTX trains connect major cities efficiently. Spring (April-May) for cherry blossoms or fall (September-November) for foliage are optimal seasons.
+User: What's the visa situation for tourists?
+Assistant: Many countries including US, Canada, UK, and most EU nations get 90-day visa-free entry for tourism. Check your specific nationality on the Korean embassy website. K-ETA (electronic travel authorization) costs $10 and takes 24 hours to process - apply before departure. Keep your return ticket information handy at immigration.
+User: I'll apply for the K-ETA in advance. Thanks.
+Assistant: Good plan. Also download Naver Maps (more accurate than Google Maps in Korea) and Papago translator app. T-money cards work for subway and buses nationwide - buy at convenience stores. Many restaurants don't accept foreign cards, so have cash or use ATMs. Seoul has excellent public transportation making it easy to navigate.
+
+<sep>
+
+User: What's involved in planning a trip to the Azores?
+Assistant: The Azores are nine Portuguese islands in the Atlantic. Most visitors focus on São Miguel (4-5 days) as the largest island, possibly adding Pico or Terceira (2-3 days each). Total: 7-10 days. Activities include hot springs, crater lakes, whale watching, and hiking. May-September offers best weather. Rent a car on each island for flexibility as public transport is limited.
+User: Is São Miguel sufficient for a first visit?
+Assistant: Yes, São Miguel alone provides a complete Azores experience. See Sete Cidades crater lakes, Furnas hot springs and thermal pools, tea plantations, and coastal viewpoints. Whale watching tours depart from Ponta Delgada. One week on São Miguel allows a relaxed pace without rushing. If you have extra time, Pico offers volcano hiking and wine culture.
+User: I'll focus on São Miguel then. What about accommodation?
+Assistant: Ponta Delgada (the main city) offers most hotel options and restaurants, making it a convenient base. Alternatively, stay in Furnas for thermal pool access or split your stay between regions. Book 2 months ahead for summer. Expect to pay $80-150 per night for mid-range hotels. Many include breakfast. Guesthouses and rural tourism options provide authentic experiences at lower prices.
+
+<sep>
+
+User: I need information about visiting Jordan. What should the itinerary cover?
+Assistant: Classic Jordan trips include Amman (1-2 days), Petra (2 days minimum), Wadi Rum desert (1-2 days), and Dead Sea (1 day). This covers 6-8 days total. Spring (March-May) or fall (September-November) offer comfortable temperatures. Summer is extremely hot. Book Petra hotels early as options near the site are limited. Most visitors enter visa-free or get visa on arrival.
+User: How much time is needed at Petra?
+Assistant: Allocate 2 full days minimum. Day one covers the Treasury, Street of Facades, and Royal Tombs (6-8 hours). Day two allows hiking to Monastery (2-3 hours up) and exploring areas missed on day one. Petra is vast - you'll walk 10-15 km daily. Wear comfortable shoes and bring water. Entry tickets are expensive ($70-90 for multi-day passes) but worth it.
+User: What about safety and logistics?
+Assistant: Jordan is very safe for tourists with welcoming locals. Hire guides at Petra entrance for historical context ($50-70 for full day). Wadi Rum requires booking Bedouin camps in advance - they include dinner, breakfast, and jeep tours. Dead Sea hotels offer day passes if you don't stay overnight. Rent a car or hire a driver for flexibility between sites. Carry Jordanian dinars for small purchases.
